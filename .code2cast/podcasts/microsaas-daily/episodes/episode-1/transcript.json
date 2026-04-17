@@ -1,0 +1,188 @@
+[
+  {
+    "speaker": "Alex",
+    "text": "Welcome back to the Micro-SaaS Daily Digest. I'm Alex, and we're diving into some serious revenue wins from the r/microsaas community. First up - a builder just hit their first $10k month after 13 months and three failed projects. 119 upvotes, 88 comments, and everyone wants to know what finally clicked.",
+    "startTime": 0,
+    "endTime": 20.573
+  },
+  {
+    "speaker": "Sam",
+    "text": "Love a good persistence story. Three failed projects before finding product-market fit? That's the real indie hacker journey right there. What's the product that finally broke through?",
+    "startTime": 20.573,
+    "endTime": 31.951
+  },
+  {
+    "speaker": "Alex",
+    "text": "It's called RankInPublic - and here's the kicker, they're crediting marketing as the game changer. Quote:",
+    "startTime": 31.951,
+    "endTime": 39.01
+  },
+  {
+    "speaker": "Commenter",
+    "text": "And started to understand the importance of marketing!",
+    "startTime": 39.01,
+    "endTime": 41.936
+  },
+  {
+    "speaker": "Sam",
+    "text": "Classic. You can build the perfect product but if nobody knows about it, you're just talking to yourself in a very expensive room.",
+    "startTime": 41.936,
+    "endTime": 48.809
+  },
+  {
+    "speaker": "Alex",
+    "text": "Speaking of marketing that works - we've got a detailed breakdown from someone who just hit $1k revenue in their first month. CheckVibe, a security scanner for AI-built apps. 50 paying customers, 2000 signups. But here's where it gets interesting - they're crediting TikTok slideshows for driving massive growth.",
+    "startTime": 48.809,
+    "endTime": 69.103
+  },
+  {
+    "speaker": "Sam",
+    "text": "TikTok for B2B SaaS? That's not exactly conventional wisdom. What kind of content are we talking about?",
+    "startTime": 69.103,
+    "endTime": 76.208
+  },
+  {
+    "speaker": "Alex",
+    "text": "Quote:",
+    "startTime": 76.208,
+    "endTime": 76.858
+  },
+  {
+    "speaker": "Commenter",
+    "text": "TikTok Slideshows. Didn't see this coming. A list of AI tools I use, no branding, looked like a random founder sharing a stack. One slideshow quietly drove signups for days. Free distribution that most SaaS founders completely ignore. In total we got over 1 Million views with 2 viral slideshows alone.",
+    "startTime": 76.858,
+    "endTime": 99.428
+  },
+  {
+    "speaker": "Sam",
+    "text": "A million views from tool stack slideshows? I'm stealing that strategy immediately. The no-branding approach is brilliant too - it's authentic, not salesy.",
+    "startTime": 99.428,
+    "endTime": 110.063
+  },
+  {
+    "speaker": "Alex",
+    "text": "But wait, there's more. Their cold outreach strategy is genius. Instead of generic 'hey try my thing' emails, they scan the prospect's app first and send them their actual security findings. Quote:",
+    "startTime": 110.063,
+    "endTime": 121.905
+  },
+  {
+    "speaker": "Commenter",
+    "text": "Cold outreach where we scanned the prospect's app first and sent them the findings. Way better than 'hey wanna try my thing.' People pay attention when you show them their own leaking API key.",
+    "startTime": 121.905,
+    "endTime": 133.747
+  },
+  {
+    "speaker": "Sam",
+    "text": "That's not cold outreach, that's free consulting with a product demo built in. Of course it works - you're literally solving their problem before they even know they have it.",
+    "startTime": 133.747,
+    "endTime": 143.546
+  },
+  {
+    "speaker": "Alex",
+    "text": "Now, speaking of finding customers, the community is having a collective eye roll moment. Someone asked how many people have built tools for finding customers on Reddit. The responses are... salty. 13 upvotes but the comments are roasting everyone.",
+    "startTime": 143.546,
+    "endTime": 160.543
+  },
+  {
+    "speaker": "Sam",
+    "text": "Oh no, is this about the oversaturation of Reddit lead gen tools? Because I've seen like twenty different ones this month.",
+    "startTime": 160.543,
+    "endTime": 167.323
+  },
+  {
+    "speaker": "Alex",
+    "text": "Exactly. Quote:",
+    "startTime": 167.323,
+    "endTime": 168.484
+  },
+  {
+    "speaker": "Commenter",
+    "text": "STOP this, please. Instead of building this, you can simply get a good 8 hours of sleep consistently for a week. You'll feel refreshed and be able to work productively on something useful for humanity.",
+    "startTime": 168.484,
+    "endTime": 180.883
+  },
+  {
+    "speaker": "Sam",
+    "text": "Brutal but fair. The irony is thick - people building tools to find customers who can't find customers for their customer-finding tools.",
+    "startTime": 180.883,
+    "endTime": 189.01
+  },
+  {
+    "speaker": "Alex",
+    "text": "One commenter nailed the feedback loop. Quote:",
+    "startTime": 189.01,
+    "endTime": 191.471
+  },
+  {
+    "speaker": "Commenter",
+    "text": "honestly the irony is that half these tools end up getting used to spam the exact subreddits where people are complaining about being spammed lol",
+    "startTime": 191.471,
+    "endTime": 200.759
+  },
+  {
+    "speaker": "Sam",
+    "text": "It's like inception but for spam. We need a moratorium on Reddit lead tools until someone builds one that actually works.",
+    "startTime": 200.759,
+    "endTime": 207.864
+  },
+  {
+    "speaker": "Alex",
+    "text": "Meanwhile, there's a strategy debate brewing about blogging versus cold outreach. A B2B SaaS founder is wondering if content marketing is worth the time investment. The community is split.",
+    "startTime": 207.864,
+    "endTime": 218.406
+  },
+  {
+    "speaker": "Sam",
+    "text": "Classic question. Short-term cash flow versus long-term compound growth. What's the consensus?",
+    "startTime": 218.406,
+    "endTime": 224.908
+  },
+  {
+    "speaker": "Alex",
+    "text": "Mixed, but here's a smart take. Quote:",
+    "startTime": 224.908,
+    "endTime": 227.137
+  },
+  {
+    "speaker": "Commenter",
+    "text": "blog can work but only if it is tied to real buying intent. most saas blogs fail because they write generic advice nobody is searching when they are actually ready to buy. if your posts map to specific problems your buyers are actively trying to solve, it can bring in better leads than cold outreach over time but it is slower, so early on you still need direct channels alongside it",
+    "startTime": 227.137,
+    "endTime": 252.446
+  },
+  {
+    "speaker": "Sam",
+    "text": "That's the key insight - search intent. Don't write 'How to be more productive' - write 'How to fix broken sales pipeline reporting in HubSpot.' Be specific, be tactical.",
+    "startTime": 252.446,
+    "endTime": 263.545
+  },
+  {
+    "speaker": "Alex",
+    "text": "Quick hits from the community showcase threads: SheetLink is doing bank-to-spreadsheet sync with Claude integration, Huntopic is another AI lead discovery tool despite the roasting, and TagJournal is building journaling as a database with structured tags.",
+    "startTime": 263.545,
+    "endTime": 278.174
+  },
+  {
+    "speaker": "Sam",
+    "text": "TagJournal sounds interesting. Structured journaling could solve the 'I wrote down my thoughts but can't find them later' problem. That's actually useful unlike Reddit tool number 47.",
+    "startTime": 278.174,
+    "endTime": 287.787
+  },
+  {
+    "speaker": "Alex",
+    "text": "The pattern I'm seeing is tools that solve very specific, painful problems are getting traction. CheckVibe found security gaps nobody was addressing. SheetLink solved weekend CFO spreadsheet hell. Be specific, be useful, be different.",
+    "startTime": 287.787,
+    "endTime": 302.648
+  },
+  {
+    "speaker": "Sam",
+    "text": "And maybe don't build another Reddit lead tool unless you want to be the subject of next week's roast thread.",
+    "startTime": 302.648,
+    "endTime": 307.803
+  },
+  {
+    "speaker": "Alex",
+    "text": "That's a wrap on today's micro-SaaS digest. Keep building, keep shipping, and remember - marketing matters as much as your code. This podcast is brought to you by code2cast - turn any repo into a podcast at code2cast.com.",
+    "startTime": 307.803,
+    "endTime": 322.292
+  }
+]

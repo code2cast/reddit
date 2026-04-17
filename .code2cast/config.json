@@ -1,0 +1,29 @@
+{
+  "name": "Reddit",
+  "include": [
+    "posts/2026-04-15/microsaas/*.md"
+  ],
+  "exclude": [
+    "node_modules",
+    ".git",
+    ".venv"
+  ],
+  "theme": "casual",
+  "durationMinutes": 5,
+  "cast": [
+    {
+      "name": "Alex",
+      "role": "host"
+    },
+    {
+      "name": "Sam",
+      "role": "guest"
+    },
+    {
+      "name": "Commenter",
+      "role": "narrator"
+    }
+  ],
+  "soundBites": [],
+  "defaultPodcast": "microsaas-daily"
+}

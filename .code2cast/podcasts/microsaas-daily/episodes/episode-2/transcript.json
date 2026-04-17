@@ -1,0 +1,188 @@
+[
+  {
+    "speaker": "Alex",
+    "text": "Welcome back to Reddit Roundup! I'm Alex, and today we're diving into a week where the r/microsaas community got REAL about what's actually working versus what's just AI slop. Sam, we've got some spicy takes brewing.",
+    "startTime": 0,
+    "endTime": 15.325
+  },
+  {
+    "speaker": "Sam",
+    "text": "Oh man, Alex. This week was brutal. Someone literally titled their post 'How cooked is this subreddit' and honestly? They're not wrong. But before we roast the AI bros, let's start with something actually valuable.",
+    "startTime": 15.325,
+    "endTime": 29.814
+  },
+  {
+    "speaker": "Alex",
+    "text": "Right! So this absolute madman spent 3 weeks stalking 500 YC companies instead of working on their product — 211 upvotes — and discovered something wild. 80% are using the same growth channel.",
+    "startTime": 29.814,
+    "endTime": 43.142
+  },
+  {
+    "speaker": "Sam",
+    "text": "Creator content. Not fancy ads, not polished marketing — just people talking to cameras like they stumbled onto something cool. No brand guidelines screaming at you. The OP called out GPTZero, Brex, and a bunch of B2B tools doing this.",
+    "startTime": 43.142,
+    "endTime": 60.232
+  },
+  {
+    "speaker": "Alex",
+    "text": "But here's the kicker — they mentioned Cluely's 'cheat on everything' campaign that blew up everywhere. People arguing, hating it, loving it. Didn't matter. Hit massive numbers in weeks.",
+    "startTime": 60.232,
+    "endTime": 71.424
+  },
+  {
+    "speaker": "Sam",
+    "text": "Classic rage marketing! Though apparently the product couldn't hold attention once people actually tried it. But the distribution? *Chef's kiss*. And now there's this whole UGC platform called Sideshift where creators make content for a dollar per thousand views.",
+    "startTime": 71.424,
+    "endTime": 89.721
+  },
+  {
+    "speaker": "Alex",
+    "text": "Sounds cheap until you realize some brands are generating 20 to 30 million views a month. The math gets spicy fast. But one commenter had a reality check. Quote:",
+    "startTime": 89.721,
+    "endTime": 98.777
+  },
+  {
+    "speaker": "Commenter",
+    "text": "YC Companies get 99% of their first users from people going through the startup directory. I did one of the batch and you get traffic without doing anything. Not sure if replicating their marketing strategy is a hack for other startups outside of this bubble.",
+    "startTime": 98.777,
+    "endTime": 114.799
+  },
+  {
+    "speaker": "Sam",
+    "text": "Ouch! That's like studying how trust fund kids make money and thinking you can copy their strategy. Speaking of patterns, someone else reverse-engineered 12 micro-SaaS tools making $5K to $15K MRR.",
+    "startTime": 114.799,
+    "endTime": 127.895
+  },
+  {
+    "speaker": "Alex",
+    "text": "174 upvotes on this one! Four traits they all shared: solve one problem for one niche, price between $15-39 per month, compete against spreadsheets not software, and the founder found the idea by being in the niche.",
+    "startTime": 127.895,
+    "endTime": 145.31
+  },
+  {
+    "speaker": "Sam",
+    "text": "The spreadsheet thing is genius. When your competition is a messy Google Sheet, your sales pitch is literally 'stop doing this by hand.' But hold up — we got some pushback in the comments that's worth hearing. Quote:",
+    "startTime": 145.31,
+    "endTime": 158.917
+  },
+  {
+    "speaker": "Commenter",
+    "text": "I've seen dozens of micro-saas tools follow the 'one niche, one problem' playbook. Most of them are dead now. That post about 12 micro-saas tools making $5K-15K MRR keeps going around. Pick a niche, solve one problem, price at $29, replace a spreadsheet. I've been in this space for years and the advice is dangerously incomplete.",
+    "startTime": 158.917,
+    "endTime": 182.509
+  },
+  {
+    "speaker": "Alex",
+    "text": "Ooof. This user goes HARD, breaking down why the $15-39 price point makes you 'permanently disposable' and how competing against spreadsheets assumes people want saving.",
+    "startTime": 182.509,
+    "endTime": 193.144
+  },
+  {
+    "speaker": "Sam",
+    "text": "And the math reality check! 300 customers at $29 is $8,700 MRR, but subtract processing, hosting, support for 300 small business owners emailing at 10pm, plus 5-8% monthly churn means you need 15-25 new customers every month just to stay flat.",
+    "startTime": 193.144,
+    "endTime": 214.228
+  },
+  {
+    "speaker": "Alex",
+    "text": "In a niche too small for content marketing and too cheap for paid ads. Yikes. But you know what's even more brutal? The community's frustration with AI slop. Someone posted 'How cooked is this subreddit' — 95 upvotes.",
+    "startTime": 214.228,
+    "endTime": 229.553
+  },
+  {
+    "speaker": "Sam",
+    "text": "This rant was UNHINGED and I'm here for it. Quote:",
+    "startTime": 229.553,
+    "endTime": 233.222
+  },
+  {
+    "speaker": "Commenter",
+    "text": "Every single gawd damn day I open this app to this subreddit and see the same AI generated SLOP. Lead finder, market your SaaS, reddit scraper, AI powered task reminder, AI video generator, and the list goes on. You geniuenly cannot scroll more than 2 posts without seeing this slop.",
+    "startTime": 233.222,
+    "endTime": 255.095
+  },
+  {
+    "speaker": "Alex",
+    "text": "The comments got even better. Someone said it feels like 'a monkey has an AK-47' and another person joked about creating ANOTHER Reddit lead finder. Because apparently we need more of those!",
+    "startTime": 255.095,
+    "endTime": 264.987
+  },
+  {
+    "speaker": "Sam",
+    "text": "One commenter nailed it though — everyone's building AI tools but can't explain who they're for. 'AI video maker' isn't a niche, it's a feature. The products that actually grow solve one specific problem.",
+    "startTime": 264.987,
+    "endTime": 278.687
+  },
+  {
+    "speaker": "Alex",
+    "text": "Speaking of solutions that actually work — we've got an inspiring success story. A solo dev who was 'terrified of sales' just hit $1000 MRR with a boring compliance SaaS. 82 upvotes.",
+    "startTime": 278.687,
+    "endTime": 291.597
+  },
+  {
+    "speaker": "Sam",
+    "text": "This is exactly the anti-slop we need! They built something from their IT compliance background — privacy regulations, accessibility audits. Zero customer validation, zero market research. Just automated the painful stuff they knew existed.",
+    "startTime": 291.597,
+    "endTime": 307.851
+  },
+  {
+    "speaker": "Alex",
+    "text": "And their 'marketing' strategy? Show up where people are already complaining about compliance headaches, answer honestly, help first, mention product later. No cold DMs, no ad spend, no content calendar.",
+    "startTime": 307.851,
+    "endTime": 319.507
+  },
+  {
+    "speaker": "Sam",
+    "text": "One commenter perfectly captured why this works. Quote:",
+    "startTime": 319.507,
+    "endTime": 323.222
+  },
+  {
+    "speaker": "Commenter",
+    "text": "the 'help first, mention product later' thing is underrated in the worst way. everyone treats it like a charity move but it's actually the cheapest lead gen that exists because you're pre qualifying people twice. once when they ask the question in public, and again when they keep talking to you after you've helped them without asking for anything.",
+    "startTime": 323.222,
+    "endTime": 344.073
+  },
+  {
+    "speaker": "Alex",
+    "text": "And to cap off our feel-good segment — a husband and wife team who forgot to enable Stripe notifications and discovered someone had bought their LinkedIn tool's lifetime plan 2 days earlier! 126 upvotes.",
+    "startTime": 344.073,
+    "endTime": 357.215
+  },
+  {
+    "speaker": "Sam",
+    "text": "The stress of not knowing you already had your first customer! They said it best: 'one payment is not a business, but it is proof that what we built actually works for someone, and that flips something in your head.'",
+    "startTime": 357.215,
+    "endTime": 369.429
+  },
+  {
+    "speaker": "Alex",
+    "text": "Quick hits before we wrap: Someone's only making $500/month but told people to ask them anything — multiple founders in the same boat chimed in. The reality is most of us are still grinding toward that first $1K.",
+    "startTime": 369.429,
+    "endTime": 382.2
+  },
+  {
+    "speaker": "Sam",
+    "text": "And in our 'you can't make this up' category: A founder claiming to be 'trusted by 179+ founders' when they literally just got their first paying customer. The community called that out REAL quick.",
+    "startTime": 382.2,
+    "endTime": 394.925
+  },
+  {
+    "speaker": "Alex",
+    "text": "That's a wrap on this week's Reddit Roundup! The micro-SaaS community served up honesty, called out the nonsense, and reminded us that behind every overnight success is usually months of wondering if anyone will ever pay.",
+    "startTime": 394.925,
+    "endTime": 408.021
+  },
+  {
+    "speaker": "Sam",
+    "text": "Keep building, keep shipping, and please — PLEASE — stop making Reddit lead gen tools. We have enough.",
+    "startTime": 408.021,
+    "endTime": 414.755
+  },
+  {
+    "speaker": "Alex",
+    "text": "This podcast is brought to you by code2cast — turn any repo into a podcast at code2cast.com.",
+    "startTime": 414.755,
+    "endTime": 420.885
+  }
+]

@@ -1,0 +1,163 @@
+{
+  "title": "Micro-SaaS Daily Digest: $10K Months, TikTok Tactics, and Reddit Tool Fatigue",
+  "description": "Revenue wins, marketing strategies that actually work, and why everyone needs to stop building Reddit lead tools",
+  "segments": [
+    {
+      "speaker": "Alex",
+      "text": "Welcome back to the Micro-SaaS Daily Digest. I'm Alex, and we're diving into some serious revenue wins from the r/microsaas community. First up - a builder just hit their first $10k month after 13 months and three failed projects. 119 upvotes, 88 comments, and everyone wants to know what finally clicked."
+    },
+    {
+      "speaker": "Sam",
+      "text": "Love a good persistence story. Three failed projects before finding product-market fit? That's the real indie hacker journey right there. What's the product that finally broke through?"
+    },
+    {
+      "speaker": "Alex",
+      "text": "It's called RankInPublic - and here's the kicker, they're crediting marketing as the game changer. Quote:"
+    },
+    {
+      "speaker": "Commenter",
+      "text": "And started to understand the importance of marketing!"
+    },
+    {
+      "speaker": "Sam",
+      "text": "Classic. You can build the perfect product but if nobody knows about it, you're just talking to yourself in a very expensive room."
+    },
+    {
+      "speaker": "Alex",
+      "text": "Speaking of marketing that works - we've got a detailed breakdown from someone who just hit $1k revenue in their first month. CheckVibe, a security scanner for AI-built apps. 50 paying customers, 2000 signups. But here's where it gets interesting - they're crediting TikTok slideshows for driving massive growth."
+    },
+    {
+      "speaker": "Sam",
+      "text": "TikTok for B2B SaaS? That's not exactly conventional wisdom. What kind of content are we talking about?"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Quote:"
+    },
+    {
+      "speaker": "Commenter",
+      "text": "TikTok Slideshows. Didn't see this coming. A list of AI tools I use, no branding, looked like a random founder sharing a stack. One slideshow quietly drove signups for days. Free distribution that most SaaS founders completely ignore. In total we got over 1 Million views with 2 viral slideshows alone."
+    },
+    {
+      "speaker": "Sam",
+      "text": "A million views from tool stack slideshows? I'm stealing that strategy immediately. The no-branding approach is brilliant too - it's authentic, not salesy."
+    },
+    {
+      "speaker": "Alex",
+      "text": "But wait, there's more. Their cold outreach strategy is genius. Instead of generic 'hey try my thing' emails, they scan the prospect's app first and send them their actual security findings. Quote:"
+    },
+    {
+      "speaker": "Commenter",
+      "text": "Cold outreach where we scanned the prospect's app first and sent them the findings. Way better than 'hey wanna try my thing.' People pay attention when you show them their own leaking API key."
+    },
+    {
+      "speaker": "Sam",
+      "text": "That's not cold outreach, that's free consulting with a product demo built in. Of course it works - you're literally solving their problem before they even know they have it."
+    },
+    {
+      "speaker": "Alex",
+      "text": "Now, speaking of finding customers, the community is having a collective eye roll moment. Someone asked how many people have built tools for finding customers on Reddit. The responses are... salty. 13 upvotes but the comments are roasting everyone."
+    },
+    {
+      "speaker": "Sam",
+      "text": "Oh no, is this about the oversaturation of Reddit lead gen tools? Because I've seen like twenty different ones this month."
+    },
+    {
+      "speaker": "Alex",
+      "text": "Exactly. Quote:"
+    },
+    {
+      "speaker": "Commenter",
+      "text": "STOP this, please. Instead of building this, you can simply get a good 8 hours of sleep consistently for a week. You'll feel refreshed and be able to work productively on something useful for humanity."
+    },
+    {
+      "speaker": "Sam",
+      "text": "Brutal but fair. The irony is thick - people building tools to find customers who can't find customers for their customer-finding tools."
+    },
+    {
+      "speaker": "Alex",
+      "text": "One commenter nailed the feedback loop. Quote:"
+    },
+    {
+      "speaker": "Commenter",
+      "text": "honestly the irony is that half these tools end up getting used to spam the exact subreddits where people are complaining about being spammed lol"
+    },
+    {
+      "speaker": "Sam",
+      "text": "It's like inception but for spam. We need a moratorium on Reddit lead tools until someone builds one that actually works."
+    },
+    {
+      "speaker": "Alex",
+      "text": "Meanwhile, there's a strategy debate brewing about blogging versus cold outreach. A B2B SaaS founder is wondering if content marketing is worth the time investment. The community is split."
+    },
+    {
+      "speaker": "Sam",
+      "text": "Classic question. Short-term cash flow versus long-term compound growth. What's the consensus?"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Mixed, but here's a smart take. Quote:"
+    },
+    {
+      "speaker": "Commenter",
+      "text": "blog can work but only if it is tied to real buying intent. most saas blogs fail because they write generic advice nobody is searching when they are actually ready to buy. if your posts map to specific problems your buyers are actively trying to solve, it can bring in better leads than cold outreach over time but it is slower, so early on you still need direct channels alongside it"
+    },
+    {
+      "speaker": "Sam",
+      "text": "That's the key insight - search intent. Don't write 'How to be more productive' - write 'How to fix broken sales pipeline reporting in HubSpot.' Be specific, be tactical."
+    },
+    {
+      "speaker": "Alex",
+      "text": "Quick hits from the community showcase threads: SheetLink is doing bank-to-spreadsheet sync with Claude integration, Huntopic is another AI lead discovery tool despite the roasting, and TagJournal is building journaling as a database with structured tags."
+    },
+    {
+      "speaker": "Sam",
+      "text": "TagJournal sounds interesting. Structured journaling could solve the 'I wrote down my thoughts but can't find them later' problem. That's actually useful unlike Reddit tool number 47."
+    },
+    {
+      "speaker": "Alex",
+      "text": "The pattern I'm seeing is tools that solve very specific, painful problems are getting traction. CheckVibe found security gaps nobody was addressing. SheetLink solved weekend CFO spreadsheet hell. Be specific, be useful, be different."
+    },
+    {
+      "speaker": "Sam",
+      "text": "And maybe don't build another Reddit lead tool unless you want to be the subject of next week's roast thread."
+    },
+    {
+      "speaker": "Alex",
+      "text": "That's a wrap on today's micro-SaaS digest. Keep building, keep shipping, and remember - marketing matters as much as your code. This podcast is brought to you by code2cast - turn any repo into a podcast at code2cast.com."
+    }
+  ],
+  "estimatedDurationSeconds": 300,
+  "references": [
+    {
+      "url": "https://www.reddit.com/r/microsaas/comments/1sn3je8/after_13_months_and_3_failed_projects_i_finally/",
+      "title": "After 13 months and 3 failed projects I finally made $10k+ in a month",
+      "type": "discussion"
+    },
+    {
+      "url": "https://www.reddit.com/r/microsaas/comments/1snatr4/month_1_after_launching_my_saas_1k_revenue_50/",
+      "title": "Month 1 after launching my SaaS: $1k revenue, 50 paying customers, 2000 signups",
+      "type": "discussion"
+    },
+    {
+      "url": "https://www.reddit.com/r/microsaas/comments/1snbygm/how_many_people_in_this_subreddit_built_a_tool/",
+      "title": "How many people in this subreddit built a tool for finding customer on reddit?",
+      "type": "discussion"
+    },
+    {
+      "url": "https://www.reddit.com/r/microsaas/comments/1smzogh/can_a_blog_help_sell_my_saas_product_or_am_i/",
+      "title": "Can a blog help sell my SaaS product or am I wasting time?",
+      "type": "discussion"
+    },
+    {
+      "url": "https://rankinpublic.xyz/",
+      "title": "RankInPublic",
+      "type": "tool"
+    },
+    {
+      "url": "https://checkvibe.dev/",
+      "title": "CheckVibe - Security scanner for AI-built apps",
+      "type": "tool"
+    }
+  ]
+}
