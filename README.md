@@ -1,5 +1,7 @@
 # r/microsaas Daily Digest
 
+[![code2cast](https://code2cast.com/api/badge/org/reddit/podcasts/microsaas-daily?show=episodes)](https://code2cast.com/org/reddit/podcasts/microsaas-daily)
+
 Scrapes the top posts and comments from [r/microsaas](https://www.reddit.com/r/microsaas/) and turns them into daily podcast episodes using [`code2cast`](https://code2cast.com).
 
 **Listen:** [code2cast.com/org/reddit/podcasts/microsaas-daily](https://code2cast.com/org/reddit/podcasts/microsaas-daily)
