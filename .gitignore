@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.pyc
+.code2cast/**/segments/
+.code2cast/**/audio.mp3
